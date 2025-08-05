@@ -1,0 +1,10 @@
+streamlit
+requests
+beautifulsoup4
+faiss-cpu
+langchain
+langchain-ollama
+langchain-community
+langchain-huggingface
+sentence-transformers
+numpy
